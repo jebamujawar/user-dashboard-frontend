@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+<h2>Search User</h2>
+<input type="text" id="searchInput" placeholder="Search by name or email">
+<button id="searchBtn">Search</button>
+
+<h2>User List</h2>
+<table border="1">
+  <thead>
+    <tr><th>ID</th><th>Name</th><th>Email</th><th>Actions</th></tr>
+  </thead>
+  <tbody id="userTable"></tbody>
+</table>
+
+<h2>Edit/Add User</h2>
+<form id="userForm">
+  <input type="hidden" id="userId">
+  <input type="text" id="name" placeholder="Name" required>
+  <input type="email" id="email" placeholder="Email" required>
+  <input type="password" id="password" placeholder="Password (for new user)">
+  <button type="submit">Save User</button>
+</form>
+<br>
+
+<button id="logoutBtn">Logout</button>
+
+<script src="script.js"></script>
+</body>
+</html>
