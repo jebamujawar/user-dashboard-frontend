@@ -1,4 +1,4 @@
-const API_URL = "https://my-backend.onrender.com"; // Replace with your backend URL
+const API_URL = "https://user-dashboard-backend-new.onrender.com"; // Replace with your backend URL
 
 const userTable = document.getElementById("userTable");
 const userForm = document.getElementById("userForm");
